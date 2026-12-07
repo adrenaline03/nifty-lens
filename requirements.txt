@@ -4,6 +4,9 @@ numpy
 sqlalchemy
 psycopg2-binary
 python-dotenv
+psycopg_c
+psycopg_binary
+libpq
 psycopg
 
 # Streamlit + viz
