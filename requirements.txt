@@ -4,7 +4,7 @@ numpy
 sqlalchemy
 psycopg2-binary
 python-dotenv
-psycopg_c
+# psycopg_connect
 psycopg_binary
 psycopg
 
