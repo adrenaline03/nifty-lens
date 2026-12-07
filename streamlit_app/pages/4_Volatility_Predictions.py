@@ -86,7 +86,7 @@ st.dataframe(
     "P(Medium)": st.column_config.NumberColumn(format="%.3f"),
     "P(High)": st.column_config.NumberColumn(format="%.3f"),
   },
-  use_container_width=True,
+  width="stretch",
   height=420,
 )
 
@@ -140,7 +140,7 @@ with perf_col1:
     plot_bgcolor="rgba(0,0,0,0)",
     yaxis=dict(autorange="reversed"),  # Low on top, High on bottom (standard)
   )
-  st.plotly_chart(fig_cm, use_container_width=True)
+  st.plotly_chart(fig_cm, width="stretch")
 
 with perf_col2:
   st.markdown("**Confidence Calibration**")
@@ -179,7 +179,7 @@ with perf_col2:
     yaxis=dict(range=[0, 100], showgrid=True, gridcolor="#2a2f3a"),
     xaxis=dict(showgrid=False),
   )
-  st.plotly_chart(fig_calib, use_container_width=True)
+  st.plotly_chart(fig_calib, width="stretch")
 
 st.caption(
     "**Reading the calibration chart:** Each bar is the actual accuracy of predictions "
@@ -241,7 +241,7 @@ fig_time.update_layout(
   yaxis=dict(range=[0, 100], showgrid=True, gridcolor="#2a2f3a"),
   legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
 )
-st.plotly_chart(fig_time, use_container_width=True)
+st.plotly_chart(fig_time, width="stretch")
 
 st.markdown("---")
 
@@ -285,7 +285,7 @@ fig_sector.update_layout(
   xaxis=dict(range=[45, 85], showgrid=True, gridcolor="#2a2f3a"),
   showlegend=False,
 )
-st.plotly_chart(fig_sector, use_container_width=True)
+st.plotly_chart(fig_sector, width="stretch")
 
 st.caption(
   "The 16pp spread between best (Utilities, 74%) and worst (Consumer Discretionary, 58%) "
@@ -378,7 +378,7 @@ else:
     plot_bgcolor="rgba(0,0,0,0)",
     legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
   )
-  st.plotly_chart(fig_hist, use_container_width=True)
+  st.plotly_chart(fig_hist, width="stretch")
 
   st.caption(
     "Blue = actual regime. Gold dots = model prediction. Where lines overlap, "

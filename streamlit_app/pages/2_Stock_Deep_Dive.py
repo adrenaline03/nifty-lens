@@ -144,7 +144,7 @@ fig_price.update_layout(
   yaxis=dict(showgrid=True, gridcolor="#2a2f3a"),
   legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
 )
-st.plotly_chart(fig_price, use_container_width=True)
+st.plotly_chart(fig_price, width='stretch')
 
 st.markdown("---")
 
@@ -183,7 +183,7 @@ fig_vol.update_layout(
   yaxis=dict(showgrid=True, gridcolor="#2a2f3a"),
   legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
 )
-st.plotly_chart(fig_vol, use_container_width=True)
+st.plotly_chart(fig_vol, width='stretch')
 
 st.markdown("---")
 
@@ -216,7 +216,7 @@ fig_dd.update_layout(
   xaxis=dict(showgrid=True, gridcolor="#2a2f3a"),
   yaxis=dict(showgrid=True, gridcolor="#2a2f3a", range=[None, 2]),
 )
-st.plotly_chart(fig_dd, use_container_width=True)
+st.plotly_chart(fig_dd, width='stretch')
 
 st.caption(
   "Drawdown = % below all-time-high price. "

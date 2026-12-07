@@ -107,7 +107,7 @@ fig.update_layout(
     yaxis=dict(showgrid=True, gridcolor="#2a2f3a"),
 )
 
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width='stretch')
 
 st.markdown("---")
 
@@ -140,7 +140,7 @@ fig_sector.update_layout(
     coloraxis_showscale=False,
     xaxis=dict(showgrid=True, gridcolor="#2a2f3a"),
 )
-st.plotly_chart(fig_sector, use_container_width=True)
+st.plotly_chart(fig_sector, width='stretch')
 
 st.markdown("---")
 
@@ -189,7 +189,7 @@ with gainers_col:
             format="%+.2f%%",
         ),
     },
-    use_container_width=True,
+    width="stretch",
   )
 
 with losers_col:
@@ -215,7 +215,7 @@ with losers_col:
               format="%+.2f%%",
           ),
       },
-      use_container_width=True,
+      width="stretch",
   )
 
 render_footer()

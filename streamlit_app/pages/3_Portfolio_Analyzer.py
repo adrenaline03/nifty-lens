@@ -114,7 +114,7 @@ with col1:
 with col2:
   st.write("")
   st.write("")
-  if st.button("➕ Add", disabled=(to_add_display is None), use_container_width=True):
+  if st.button("➕ Add", disabled=(to_add_display is None), width="stretch"):
     ticker_to_add = next(
       t for t, d in ticker_display.items() if d == to_add_display
     )
@@ -134,14 +134,14 @@ with col3:
   st.write("")
   c1, c2 = st.columns(2)
   with c1:
-    if st.button("⚖️", help="Normalize weights to 100%", use_container_width=True):
+    if st.button("⚖️", help="Normalize weights to 100%", width="stretch"):
       total = sum(h["weight"] for h in st.session_state.portfolio)
       if total > 0:
         for h in st.session_state.portfolio:
           h["weight"] /= total
         st.rerun()
   with c2:
-    if st.button("🗑️", help="Clear all", use_container_width=True):
+    if st.button("🗑️", help="Clear all", width="stretch"):
       st.session_state.portfolio = []
       st.rerun()
 
@@ -179,7 +179,7 @@ analyze = st.button(
   "🔍 Analyze Portfolio",
   type="primary",
   disabled=not can_analyze,
-  use_container_width=False,
+  width="content",
 )
 
 if not can_analyze:
@@ -290,7 +290,7 @@ if analyze:
                 paper_bgcolor="rgba(0,0,0,0)",
                 plot_bgcolor="rgba(0,0,0,0)",
             )
-            st.plotly_chart(fig_pie, use_container_width=True)
+            st.plotly_chart(fig_pie, width="stretch")
 
         with table_col:
             st.markdown("**Breakdown:**")
@@ -311,7 +311,7 @@ if analyze:
                         format="%.2f%%",
                     ),
                 },
-                use_container_width=True,
+                width="stretch",
             )
 
 render_footer()
